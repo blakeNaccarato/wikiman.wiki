@@ -1,9 +1,9 @@
 
 Welcome to the example wiki for **Wikiman**. This page details some advice for using GitHub Wikis, and how you should write your Markdown content to accomdate for the quirkiness of the platform. This page also serves as an example for how the table of contents looks for any given page. The content of this wiki also serves as the input to some `pytest` tests that operate directly on files and folders. This ensures that the functions of **Wikiman** are working as intended.
 
-## Don't put a heading at the top of your Markdown files
+## Don't put a heading at the top
 
-GitHub Wiki automatically generates the title at the top of every wiki page. Dashes are replaced by spaces in the filename (e.g. `Wiki-Page.md` to "Wiki Page") and the title is presented above your content. If you're linting your Markdown documentation, you may need to disable a warning about missing a heading on the first line. If you're using the [markdownlint] extension in VSCode, you can disable the `first-line-heading` warning by inserting the following into your `settings.json`.
+Don't put a heading at the top of your Markdown files. GitHub Wiki automatically generates the title at the top of every wiki page. Dashes are replaced by spaces in the filename (e.g. `Wiki-Page.md` to "Wiki Page") and the title is presented above your content. If you're linting your Markdown documentation, you may need to disable a warning about missing a heading on the first line. If you're using the [markdownlint] extension in VSCode, you can disable the `first-line-heading` warning by inserting the following into your `settings.json`.
 
 ```jsonc
 // Contents of "settings.json"
@@ -20,13 +20,13 @@ GitHub Wiki automatically generates the title at the top of every wiki page. Das
 
 [markdownlint]: https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint
 
+## Don't use first-level headings (#)
+
+This advice may be classified as a matter of preference, but I don't recommend using first-level headings (lines prefixed by a single "#") at all. This has to do with the size at which first-level headings are rendered by GitHub Wiki, compared with that of the page title.
+
 ## Don't rename `Home.md`
 
 GitHub Wikis requires a `Home.md` file to be in your project. This serves as the home page, and it cannot be named differently. This, coupled with the fact that page titles are generated from Markdown filenames, means that every GitHub Wiki has "Home" at its root.
-
-## Try not to use first-level headings (#) at all
-
-This advice may be classified as a matter of preference, but I don't recommend using first-level headings (lines prefixed by a single "#") at all. This has to do with the size at which first-level headings are rendered by GitHub Wiki, compared with that of the page title.
 
 ## Wikiman generates tables of contents
 
