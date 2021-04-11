@@ -1,0 +1,1 @@
+Up: [Home](https://github.com/blakeNaccarato/wikiman.git/wiki/Home)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Measure transient respite](https://github.com/blakeNaccarato/wikiman.git/wiki/Measure-Transient-Respite)

@@ -1,0 +1,1 @@
+Up: [Official union advantage](https://github.com/blakeNaccarato/wikiman.git/wiki/Official-Union-Advantage)&nbsp;&nbsp;&nbsp;&nbsp;Prev: [Close waste transform](https://github.com/blakeNaccarato/wikiman.git/wiki/Close-Waste-Transform)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Serpentine hurry butcher](https://github.com/blakeNaccarato/wikiman.git/wiki/Serpentine-Hurry-Butcher)

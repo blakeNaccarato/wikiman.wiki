@@ -1,0 +1,1 @@
+Up: [Impeach vermilion vacuum](https://github.com/blakeNaccarato/wikiman.git/wiki/Impeach-Vermilion-Vacuum)&nbsp;&nbsp;&nbsp;&nbsp;Prev: [Official union advantage](https://github.com/blakeNaccarato/wikiman.git/wiki/Official-Union-Advantage)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Measure transient respite](https://github.com/blakeNaccarato/wikiman.git/wiki/Measure-Transient-Respite)

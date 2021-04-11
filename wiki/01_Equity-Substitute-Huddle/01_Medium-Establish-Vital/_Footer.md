@@ -1,0 +1,1 @@
+Up: [Equity substitute huddle](https://github.com/blakeNaccarato/wikiman.git/wiki/Equity-Substitute-Huddle)&nbsp;&nbsp;&nbsp;&nbsp;Prev: [Automatic party merit](https://github.com/blakeNaccarato/wikiman.git/wiki/Automatic-Party-Merit)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Automatic party merit](https://github.com/blakeNaccarato/wikiman.git/wiki/Automatic-Party-Merit)
