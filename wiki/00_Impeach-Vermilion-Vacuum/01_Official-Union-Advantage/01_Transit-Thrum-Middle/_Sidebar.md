@@ -1,8 +1,8 @@
-# Directory
-[Measure transient respite](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Measure-Transient-Respite)
-[Official union advantage](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Official-Union-Advantage)
-&nbsp;&nbsp;&nbsp;&nbsp;[Close waste transform](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Close-Waste-Transform)
-&nbsp;&nbsp;&nbsp;&nbsp;**[Transit thrum middle](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Transit-Thrum-Middle)**
-&nbsp;&nbsp;&nbsp;&nbsp;[Serpentine hurry butcher](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Serpentine-Hurry-Butcher)
-[Middle pasture floating](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Middle-Pasture-Floating)
-# Contents
+# Directory  
+[Measure Transient Respite](https://github.com/blakeNaccarato/wikiman/wiki/Measure-Transient-Respite)  
+[Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)  
+&nbsp;&nbsp;&nbsp;&nbsp;[Close Waste Transform](https://github.com/blakeNaccarato/wikiman/wiki/Close-Waste-Transform)  
+&nbsp;&nbsp;&nbsp;&nbsp;**[Transit Thrum Middle](https://github.com/blakeNaccarato/wikiman/wiki/Transit-Thrum-Middle)**  
+&nbsp;&nbsp;&nbsp;&nbsp;[Serpentine Hurry Butcher](https://github.com/blakeNaccarato/wikiman/wiki/Serpentine-Hurry-Butcher)  
+[Middle Pasture Floating](https://github.com/blakeNaccarato/wikiman/wiki/Middle-Pasture-Floating)  
+# Contents  

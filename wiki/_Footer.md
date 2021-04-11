@@ -1,1 +1,1 @@
-Next: [Impeach vermilion vacuum](https://github.com/blakeNaccarato/wikiman.wiki.git/wiki/Impeach-Vermilion-Vacuum)
+Next: [Impeach Vermilion Vacuum](https://github.com/blakeNaccarato/wikiman/wiki/Impeach-Vermilion-Vacuum)
