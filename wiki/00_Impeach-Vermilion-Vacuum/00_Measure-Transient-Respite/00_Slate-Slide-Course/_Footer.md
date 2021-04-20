@@ -1,1 +1,1 @@
-Next: [Height Collar Detail](https://github.com/blakeNaccarato/wikiman.git/wiki/Height-Collar-Detail)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Measure Transient Respite](https://github.com/blakeNaccarato/wikiman.git/wiki/Measure-Transient-Respite)
+Next: [Height Collar Detail](https://github.com/blakeNaccarato/wikiman/wiki/Height-Collar-Detail)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Measure Transient Respite](https://github.com/blakeNaccarato/wikiman/wiki/Measure-Transient-Respite)
