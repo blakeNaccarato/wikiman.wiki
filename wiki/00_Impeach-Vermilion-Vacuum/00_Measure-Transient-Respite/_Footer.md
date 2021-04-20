@@ -1,1 +1,1 @@
-Up: [Impeach Vermilion Vacuum](https://github.com/blakeNaccarato/wikiman/wiki/Impeach-Vermilion-Vacuum)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)
+Next: [Slate Slide Course](https://github.com/blakeNaccarato/wikiman.git/wiki/Slate-Slide-Course)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Impeach Vermilion Vacuum](https://github.com/blakeNaccarato/wikiman.git/wiki/Impeach-Vermilion-Vacuum)

@@ -1,0 +1,1 @@
+Next: [Serpentine Hurry Butcher](https://github.com/blakeNaccarato/wikiman.git/wiki/Serpentine-Hurry-Butcher)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Transit Thrum Middle](https://github.com/blakeNaccarato/wikiman.git/wiki/Transit-Thrum-Middle)
