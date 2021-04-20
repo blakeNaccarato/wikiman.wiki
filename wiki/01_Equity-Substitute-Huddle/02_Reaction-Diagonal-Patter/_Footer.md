@@ -1,1 +1,1 @@
-Prev: [Medium Establish Vital](https://github.com/blakeNaccarato/wikiman/wiki/Medium-Establish-Vital)&nbsp;&nbsp;&nbsp;&nbsp;Next: [Home](https://github.com/blakeNaccarato/wikiman/wiki/Home)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Equity Substitute Huddle](https://github.com/blakeNaccarato/wikiman/wiki/Equity-Substitute-Huddle)
+Prev: [Medium Establish Vital](https://github.com/blakeNaccarato/wikiman/wiki/Medium-Establish-Vital)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Equity Substitute Huddle](https://github.com/blakeNaccarato/wikiman/wiki/Equity-Substitute-Huddle)
