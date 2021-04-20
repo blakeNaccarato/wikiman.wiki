@@ -1,1 +1,1 @@
-Next: [Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Slate Slide Course](https://github.com/blakeNaccarato/wikiman/wiki/Slate-Slide-Course)
+Next: [Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)&nbsp;&nbsp;&nbsp;&nbsp;Prev: [Slate Slide Course](https://github.com/blakeNaccarato/wikiman/wiki/Slate-Slide-Course)

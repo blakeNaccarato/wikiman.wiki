@@ -1,1 +1,1 @@
-Next: [Transit Thrum Middle](https://github.com/blakeNaccarato/wikiman/wiki/Transit-Thrum-Middle)&nbsp;&nbsp;&nbsp;&nbsp;Up: [Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)
+Next: [Transit Thrum Middle](https://github.com/blakeNaccarato/wikiman/wiki/Transit-Thrum-Middle)&nbsp;&nbsp;&nbsp;&nbsp;Prev: [Official Union Advantage](https://github.com/blakeNaccarato/wikiman/wiki/Official-Union-Advantage)
